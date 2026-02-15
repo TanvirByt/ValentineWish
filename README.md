@@ -21,7 +21,7 @@ This project is built using simple yet powerful web technologies:
 
 ## How to View
 
-To experience "Will You Be My Valentine?", simply visit  from any modern web browser.
+To experience "Will You Be My Valentine?", simply visit https://aihujaifa.github.io/ValentineWish/ from any modern web browser.
 
 ## How to Contribute
 
